@@ -13,8 +13,8 @@
 ### `$ kubectl get developer nicholas-wise -n bandung -o yaml`
 
 ```yaml
-apiVersion: wisee.info/v1alpha1
-kind: Developer
+apiVersion: nicholaswisee/junior
+kind: aspiringEngineer
 metadata:
   name: nicholas-wise
   namespace: bandung
