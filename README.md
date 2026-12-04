@@ -2,15 +2,16 @@
 
 <p align="center">
   informatics junior @ itb · bandung, indonesia<br><br>
-  i build full-stack web apps with TypeScript and spend the rest of my time<br>
-  exploring technologies that i barely understand.<br>
-  i also dabble in Go backends, neovim configs, and a bit of AI/ML.<br><br>
+  i've been building build full-stack web apps with TypeScript for 3+ years <br> 
+  and spent the last few years <br>
+  exploring the everchanging landscape of cs. <br>
+  i also dabble in systems architecture, devops, and a bit of machine learning.<br><br>
   <a href="https://wisee.info">wisee.info</a>
 </p>
 
 ---
 
-### `$ kubectl get developer nicholas-wise -n bandung -o yaml`
+### `$ kubectl get service -n bandung -o yaml`
 
 ```yaml
 apiVersion: nicholaswisee/junior
