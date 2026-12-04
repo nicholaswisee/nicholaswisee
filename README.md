@@ -11,7 +11,7 @@
 
 ---
 
-### `$ kubectl get service -n bandung -o yaml`
+### `$ kubectl get profile $(whoami) -o yaml`
 
 ```yaml
 apiVersion: nicholaswisee/junior
@@ -59,6 +59,6 @@ status:
 ---
 
 <p align="center">
-  <samp>managed declaratively · reconciled eventually</samp><br><br>
-  <img src="https://komarev.com/ghpvc/?username=nicholaswisee&label=inbound+requests&color=0d1117&style=flat" alt="Profile views" />
+  <samp>target defined declaratively, destination reconciled eventually</samp><br><br>
+  <img src="https://komarev.com/ghpvc/?username=nicholaswisee&label=inbound+requests&color=0d1117&style=flat" alt="inbound requests" />
 </p>
