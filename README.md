@@ -1,4 +1,4 @@
-<h1 align="center">yo, i'm Nicholas Wise 👋</h1>
+<h1 align="center">hey, i'm nicholas wise 👋</h1>
 
 <p align="center">
   informatics junior @ itb · bandung, indonesia<br><br>
