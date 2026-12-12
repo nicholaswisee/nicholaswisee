@@ -6,7 +6,7 @@
   and spent the last few years <br>
   exploring the everchanging landscape of cs. <br>
   i also dabble in systems architecture, devops, and a bit of machine learning.<br><br>
-  <a href="https://wisee.info">wisee.info</a>
+  <a href="https://nicholaswise.tech">nicholaswise.tech</a>
 </p>
 
 ---
